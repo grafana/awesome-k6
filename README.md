@@ -60,6 +60,7 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 - [Real-time stress:
 AnyCable, k6, WebSockets, and Yabeda](https://evilmartians.com/chronicles/real-time-stress-anycable-k6-websockets-and-yabeda) - Evil Martians adding "real-time stress" with k6 and WebSockets.
 - [Streamlining Performance Testing with K6 and ChatGPT](https://medium.com/@monish.correia/streamlining-performance-testing-with-k6-and-chatgpt-206c6c7db82b) - Monish Correia writes k6 tests using GitHub co-pilot.
+- [k6 vs JMeter: We Ran Both](https://aitestingguide.com/jmeter-vs-k6/) - Runs the same 100-VU test on k6 and JMeter and explains the invalid threshold syntax (exit code 104) found along the way.
 
 ## Videos
 
