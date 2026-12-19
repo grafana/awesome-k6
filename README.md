@@ -114,6 +114,7 @@ AnyCable, k6, WebSockets, and Yabeda](https://evilmartians.com/chronicles/real-t
 - [k6-expect](https://github.com/simbadltd/k6-expect) - k6 library that simplifies writing tests in a functional way by providing a jest-like syntax for expectations.
 - [k6-cdn-cache](https://github.com/stavares843/k6-cdn-cache) - k6 library that classifies each response as a CDN cache hit, miss or bypass from Cloudflare, Fastly, Akamai, CloudFront, Vercel, Netlify and RFC 9211 headers, and fails the run below a hit-rate threshold.
 - [k6-server-timing](https://github.com/stavares843/k6-server-timing) - k6 library and CLI that split response times into app, database and upstream time using the W3C Server-Timing header, with percentiles per timing, route and load phase.
+- [Deadline Warning Audit](https://github.com/manpreet712/deadline-warning-audit-toolkit/tree/main/examples/k6) - Compares tagged k6 HTTP durations with deadlines measured from scheduled arrival and rejects incomplete runs.
 
 ## CI/CD
 
