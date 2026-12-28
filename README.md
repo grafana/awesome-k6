@@ -60,6 +60,7 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 - [Real-time stress:
 AnyCable, k6, WebSockets, and Yabeda](https://evilmartians.com/chronicles/real-time-stress-anycable-k6-websockets-and-yabeda) - Evil Martians adding "real-time stress" with k6 and WebSockets.
 - [Streamlining Performance Testing with K6 and ChatGPT](https://medium.com/@monish.correia/streamlining-performance-testing-with-k6-and-chatgpt-206c6c7db82b) - Monish Correia writes k6 tests using GitHub co-pilot.
+* [k6 vs JMeter vs Gatling (2026 Comparison)](https://sdetdojo.in/k6-vs-jmeter-vs-gatling.html) Side-by-side guide comparing scripting, CI integration, resource usage, and when to pick k6, JMeter, or Gatling for API load testing.
 
 ## Videos
 
